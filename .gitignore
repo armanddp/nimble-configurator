@@ -1,0 +1,13 @@
+# Configurator app artifacts
+configurator/node_modules/
+configurator/dist/
+configurator/.vite/
+configurator/.DS_Store
+
+# Logs
+*.log
+configurator/npm-debug.log*
+configurator/yarn-debug.log*
+configurator/yarn-error.log*
+
+
